@@ -1,12 +1,8 @@
  1 - Write Difference between Abstract class and interfaces
-Interface	Abstraction
-Interface is full abstraction.	Abstraction is partial abstraction.
-Interface methods do not have body. They only contain abstract methods.	Abstraction can have abstract methods as well as concrete methods.
-To use interface in class ‘IMPLEMENTS’ word is used.	To use abstract class ‘EXTENDS’ word is used.
-We can implement more than one interface in one class.	We can only extend one abstract class not possible to have more than two abstract class extended.
-Interface variables are by default public static final.	Abstract variables are not final.
-Interface supports multiple inheritance.	Abstraction do not support multiple inheritance.
-Interface cannot have members like protected, private methods.	Abstract class can have members like protected, private methods.
+
+Interface is full abstraction. Interface methods do not have body. They only contain abstract methods. To use interface in class ‘IMPLEMENTS’ word is used. We can implement more than one interface in one class. Interface variables are by default public static final.	Interface supports multiple inheritance. Interface cannot have members like protected, private methods.	
+
+Abstraction is partial abstraction. Abstraction can have abstract methods as well as concrete methods.To use abstract class ‘EXTENDS’ word is used. Abstraction do not support multiple inheritance. We can only extend one abstract class not possible to have more than two abstract class extended.Abstract class can have members like protected, private methods.Abstract variables are not final.
 
 2 - What is method overriding?
 
