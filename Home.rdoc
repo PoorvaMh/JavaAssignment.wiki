@@ -8,7 +8,7 @@ Interface variables are by default public static final.	Abstract variables are n
 Interface supports multiple inheritance.	Abstraction do not support multiple inheritance.
 Interface cannot have members like protected, private methods.	Abstract class can have members like protected, private methods.
 
-2. What is method overriding?
+2 - What is method overriding?
 When child class have same method named as parent class then it is called as method overriding. For example, bird class is parent class which has method sound(). Bird class is parent class of sparrow which has its own method of sound() with different implementation from parent class. In this case sound() method is overridden. It is used for run time polymorphism.
 
 3. What is method overloading?
