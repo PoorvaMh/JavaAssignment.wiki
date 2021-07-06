@@ -18,54 +18,55 @@ When a class has same method with different parameters it is know as method over
 
 4 - Write Code to create 10 letter random string
 
-(({public class StringRandom {}))
-	(({public static void main(String[] args) {}))
-		(({random r1 = new random();}))
-		(({//insert expected number of letters}))
-		(({r1.randomString(10);}))
-		(({r1.randomLowerCase(10);}))
-		(({r1.randomUpperCase(10);}))
+public class StringRandom {
+	public static void main(String[] args) {
+		random r1 = new random();
+		//insert expected number of letters
+		r1.randomString(10);
+		r1.randomLowerCase(10);
+		r1.randomUpperCase(10);
 
-	(({}}))
+	}
 
 
-(({}}))
+}
 
-(({class random{}))
-	(({public void randomLowerCase(int n) {}))
-		(({int lowerCaseminimum = 97;}))
-		(({int lowerCasemaximum = 122;}))
-		(({int range = lowerCasemaximum - lowerCaseminimum + 1;}))
-		(({System.out.println("Random lower case " +n+" letter String");}))
-		(({for (int i = 1; i <= n; i++) {}))
-			(({int random = (int)(Math.random() * range) + lowerCaseminimum;}))
-			(({char ch1 = (char)random;}))
-			(({System.out.print("Random character lower case "+i+": "+ch1);	}))
-		(({}}))
-	(({}}))
-	(({public void randomUpperCase(int n) {}))
-		(({int upperCaseminimum = 65;}))
-		(({int upperCasemaximum = 90;}))
-		(({int range = upperCasemaximum - upperCaseminimum + 1;}))
-	(({System.out.println("Random upper case " +n+" letter String");}))
-		(({for (int i = 1; i <= n; i++) {}))
-			(({int random = (int)(Math.random() * range) + upperCaseminimum;}))
-			(({char ch1 = (char)random;}))
-			(({System.out.print(ch1);	}))
-		(({}}))
-	(({}}))
-	(({public void randomString(int n) {}))
-		(({int minimum = 65;}))
-		(({int maximum = 122;}))
-		(({int range = maximum - minimum + 1;}))
-		(({System.out.print("Random " +n+"  letter String");}))
-		(({for (int i = 1; i <= n; i++) {}))
-			(({int random = (int)(Math.random() * range) + minimum;}))
+class random{
+	public void randomLowerCase(int n) {
+		int lowerCaseminimum = 97;
+		int lowerCasemaximum = 122;
+		int range = lowerCasemaximum - lowerCaseminimum + 1;
+		System.out.println("Random lower case " +n+" letter String");
+		for (int i = 1; i <= n; i++) {
+			int random = (int)(Math.random() * range) + lowerCaseminimum;
+			char ch1 = (char)random;
+			System.out.print("Random character lower case "+i+": "+ch1);	
+		}
+	}
+	public void randomUpperCase(int n) {
+		int upperCaseminimum = 65;
+		int upperCasemaximum = 90;
+		int range = upperCasemaximum - upperCaseminimum + 1;
+	System.out.println("Random upper case " +n+" letter String");
+		for (int i = 1; i <= n; i++) {
+			int random = (int)(Math.random() * range) + upperCaseminimum;
+			char ch1 = (char)random;
+			System.out.print(ch1);	
+		}
+	}
+	public void randomString(int n) {
+		int minimum = 65;
+		int maximum = 122;
+		int range = maximum - minimum + 1;
+		System.out.print("Random " +n+"  letter String");
+		for (int i = 1; i <= n; i++) {
+			int random = (int)(Math.random() * range) + minimum;
 			
-			(({char ch1 = (char)random;}))
-			(({System.out.print(ch1);	}))
-		(({}}))
-	(({}}))
+			char ch1 = (char)random;
+			System.out.print(ch1);	
+		}
+	}
+
 	
 5 - What is the basic difference between method and constructor?
 Constructor is always same as its class-name and it does not have return type. It is always void. On the other hand, method has different name than class-name. It can never have class name and it can be void or it can have return type. 
