@@ -69,13 +69,16 @@ class random{
 
 	
 5 - What is the basic difference between method and constructor?
+
 Constructor is always same as its class-name and it does not have return type. It is always void. On the other hand, method has different name than class-name. It can never have class name and it can be void or it can have return type. 
 
 6 - What is callbyRef and CallByValue?
+
 While calling a function, we pass values of variables to it. Such functions are known as call by values. 
 While calling a function, instead of passing the values of variables, we pass address of variables(location of variables) to the function known as call by reference.
 
 7 - How String manage its Memory?
+
 Strings are stored on the heap area in a separate memory location known as String constant pool. It is a separate block of memory. JVM creates a String object with the given value in the String constant pool. Strings are immutable in nature. String maps the existing references and hence memory is saved.
 Strings are stored on the heap area in a separate memory location known as String Constant pool. String constant pool: It is a separate block of memory where all the String variables are held. String str1 = "Hello"; directly, then JVM creates a String object with the given value in a String constant pool.
 
