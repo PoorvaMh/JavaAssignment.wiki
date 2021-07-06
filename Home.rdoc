@@ -9,9 +9,11 @@ Interface supports multiple inheritance.	Abstraction do not support multiple inh
 Interface cannot have members like protected, private methods.	Abstract class can have members like protected, private methods.
 
 2 - What is method overriding?
+
 When child class have same method named as parent class then it is called as method overriding. For example, bird class is parent class which has method sound(). Bird class is parent class of sparrow which has its own method of sound() with different implementation from parent class. In this case sound() method is overridden. It is used for run time polymorphism.
 
 3. What is method overloading?
+
 When a class has same method with different parameters it is know as method overloading. For example, for addition of numbers we have method sum(int a, int b), then we can have same name method for data type double like sum(double a, double b), etc.
 
 4. Write Code to create 10 letter random string
